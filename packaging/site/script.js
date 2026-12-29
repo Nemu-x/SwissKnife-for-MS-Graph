@@ -38,7 +38,9 @@
   input.disabled = false
   input.addEventListener('input', search)
   document.addEventListener('keydown', (event) => {
-    if ((event.ctrlKey || event.metaKey) && event.code === 'KeyK') {
+    // The letter decides; the key's place only when the layout has no Latin letters (Russian).
+    const isK = /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() === 'k' : event.code === 'KeyK'
+    if (isK && (event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey) {
       event.preventDefault()
       input.focus()
     }
