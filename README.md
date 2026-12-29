@@ -131,7 +131,7 @@ See [Command line](https://github.com/Nemu-x/SwissKnife-for-MS-Graph/wiki/CLI).
 
 ## Security model
 
-- Secrets live in the OS keychain; tokens stay in the Go backend and only go to Microsoft.
+- Secrets live in the OS keychain; tokens stay in the Go backend and go only to Microsoft and, if you pair one, to your own remote worker.
 - Every write is previewed; destructive ones need the target typed back; everything is
   journaled and audited locally.
 - Read-only mode and per-profile limits (max danger, group scope) are enforced in the backend.

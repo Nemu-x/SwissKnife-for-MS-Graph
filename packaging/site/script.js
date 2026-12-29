@@ -35,7 +35,16 @@
     }))
     if (!best.length) list.append(Object.assign(document.createElement('li'), { className: 'none', textContent: list.dataset.empty }))
   }
+  input.disabled = false
   input.addEventListener('input', search)
+  document.addEventListener('keydown', (event) => {
+    // The letter decides; the key's place only when the layout has no Latin letters (Russian).
+    const isK = /^[a-z]$/i.test(event.key) ? event.key.toLowerCase() === 'k' : event.code === 'KeyK'
+    if (isK && (event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey) {
+      event.preventDefault()
+      input.focus()
+    }
+  })
   for (const idea of document.querySelectorAll('.ideas button')) {
     idea.addEventListener('click', () => {
       input.value = idea.textContent
