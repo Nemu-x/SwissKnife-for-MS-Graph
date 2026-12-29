@@ -36,8 +36,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - name: Install image library
+        run: python3 -m venv /tmp/site-venv && /tmp/site-venv/bin/pip install --quiet pillow==12.2.0
       - name: Generate landing page
-        run: python3 packaging/site/generate.py --out site
+        run: /tmp/site-venv/bin/python packaging/site/generate.py --out site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
