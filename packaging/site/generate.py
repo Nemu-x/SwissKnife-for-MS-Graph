@@ -285,7 +285,7 @@ def render_search(t, tasks, picture):
     ideas = "".join(f'<button type="button">{esc(word)}</button>' for word in f["ideas"])
     rows = "".join(f"<li><span>{esc(name)}</span><small>{esc(page)}</small></li>" for name, page, _ in tasks[:5])
     return f"""<div><div class="search"><label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.500 16.500 4 4"/></svg>
-<input id="q" type="text" placeholder="{esc(f["placeholder"])}" aria-label="{esc(t["find_title"])}" autocomplete="off" spellcheck="false"></label>
+<input id="q" type="text" placeholder="{esc(f["placeholder"])}" aria-label="{esc(t["find_title"])}" autocomplete="off" spellcheck="false" disabled></label>
 <ul id="hits" aria-live="polite" data-empty="{esc(f["empty"])}">{rows}</ul></div>
 <p class="ideas">{esc(f["try"])} {ideas}</p></div>"""
 

@@ -35,7 +35,14 @@
     }))
     if (!best.length) list.append(Object.assign(document.createElement('li'), { className: 'none', textContent: list.dataset.empty }))
   }
+  input.disabled = false
   input.addEventListener('input', search)
+  document.addEventListener('keydown', (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.code === 'KeyK') {
+      event.preventDefault()
+      input.focus()
+    }
+  })
   for (const idea of document.querySelectorAll('.ideas button')) {
     idea.addEventListener('click', () => {
       input.value = idea.textContent
