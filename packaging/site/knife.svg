@@ -1,0 +1,29 @@
+<svg class="knife" viewBox="0 0 600 470" role="img" aria-label="LABEL">
+<defs>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3f4f8"/><stop offset=".45" stop-color="#b4b8c4"/><stop offset="1" stop-color="#6d7180"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ee4650"/><stop offset=".5" stop-color="#c01d2b"/><stop offset="1" stop-color="#7f0e1a"/></linearGradient>
+<radialGradient id="node" cx=".35" cy=".3"><stop stop-color="#e2f7ff"/><stop offset=".45" stop-color="#58c4f7"/><stop offset="1" stop-color="#1a74ad"/></radialGradient>
+</defs>
+<g class="net">
+<path d="M300 62 172 104 66 226 118 392 300 430 476 384 548 236 438 96 300 62M172 104 300 235 438 96M66 226 300 235 548 236M118 392 300 235 476 384M300 62V430"/>
+<g class="nodes"><circle cx="300" cy="62" r="13"/><circle cx="172" cy="104" r="9"/><circle cx="66" cy="226" r="13"/><circle cx="118" cy="392" r="10"/><circle cx="300" cy="430" r="12"/><circle cx="476" cy="384" r="9"/><circle cx="548" cy="236" r="13"/><circle cx="438" cy="96" r="10"/></g>
+</g>
+<g transform="translate(300 240) rotate(-32)">
+<g transform="translate(-118 0)">
+<g class="tool" style="--open:-104deg"><path d="M-14-26H150Q206-24 232 14 160 31 40 27H-14Z"/><path class="cut" d="M44 27Q160 31 232 14 160 19 44 16Z"/><path class="nick" d="M70-14h44q-8 9-22 9t-22-9Z"/></g>
+<g class="tool t-mail" data-for="d-mail" style="--open:118deg"><path d="M-14-15H100L114-24H176V24H114L100 15H-14Z"/><path class="cut" d="M150-24h26v48h-26Z"/></g>
+</g>
+<g transform="translate(118 0)">
+<g class="tool t-mfa" data-for="d-mfa" style="--open:-112deg"><path d="M14-22H-118Q-172-22-176 14L-150 16Q-148-1-130 1-114 5-122 26H14Z"/><path class="nick" d="M-96-10h40q-7 8-20 8t-20-8Z"/></g>
+<g class="tool t-password" data-for="d-password" style="--open:104deg"><path d="M14-20H-186L-196 12-186 24-176 13-166 24-156 13-146 24-136 13-126 24-116 13-106 24-96 13-86 24-76 13-66 24-56 13-46 22H14Z"/><path class="nick" d="M-150-8h40q-7 8-20 8t-20-8Z"/></g>
+</g>
+<g class="handle">
+<rect x="-164" y="-42" width="328" height="84" rx="42" fill="#3b3e4a"/>
+<rect x="-160" y="-38" width="320" height="76" rx="38" fill="url(#red)"/>
+<path d="M-120-31H120" stroke="#ff9aa0" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+<path d="M-52-15H52M-52 1H52M-52 17H52" stroke="#6b0a15" stroke-width="7" stroke-linecap="round"/>
+<g fill="url(#steel)" stroke="#4a4d59" stroke-width="1.5"><path d="m-118-21 18.200 10.500v21L-118 21l-18.200-10.500v-21Z"/><path d="m118-21 18.200 10.500v21L118 21l-18.200-10.500v-21Z"/></g>
+<circle cx="-118" r="8" fill="#8a8e9b"/><circle cx="118" r="8" fill="#8a8e9b"/>
+</g>
+</g>
+</svg>

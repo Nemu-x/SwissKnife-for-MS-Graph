@@ -7,7 +7,7 @@ One-time setup, then every release is two version bumps, notes, and a tag on `ma
 ### Pages (download site)
 Repo **Settings → Pages → Source = "GitHub Actions"**. The `pages.yml` workflow
 regenerates the landing page from releases, deploys it to
-`https://nemu-x.github.io/SwissKnife-for-MS-Graph/`, and publishes the AUR package.
+`https://swissknife.nemux.dev/`, and publishes the AUR package.
 It runs when the Release workflow **succeeds**.
 
 ### Secrets (Settings → Secrets and variables → Actions → New repository secret)
